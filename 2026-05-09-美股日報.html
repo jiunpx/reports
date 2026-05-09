@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美股盤後簡報 — 2026.05.08</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; background: #0d0d12; color: #e8e8ed; line-height: 1.5; }
+
+  header { background: #0d0d12; border-bottom: 1px solid #1c1c28; padding: 28px 20px 20px; text-align: center; }
+  .label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #44445a; margin-bottom: 6px; }
+  header h1 { font-size: 22px; font-weight: 700; color: #fff; }
+  .meta { font-size: 12px; color: #44445a; margin-top: 6px; }
+  .badge { display: inline-block; margin-top: 10px; padding: 3px 12px; border-radius: 20px; font-size: 11px; background: #1c1c28; color: #666; border: 1px solid #2a2a3a; }
+
+  .wrap { max-width: 680px; margin: 0 auto; padding: 16px 14px 56px; }
+
+  /* section label */
+  .sec { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: #3a3a50; margin: 22px 0 10px; }
+
+  /* ETF 大盤雙格 */
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .etf-card { background: #131320; border: 1px solid #1c1c2e; border-radius: 14px; padding: 14px 16px; }
+  .etf-ticker { font-size: 13px; font-weight: 700; color: #fff; }
+  .etf-name { font-size: 10px; color: #3a3a50; margin-bottom: 6px; }
+  .etf-price { font-size: 20px; font-weight: 700; color: #fff; }
+  .etf-chg { font-size: 12px; margin-top: 3px; }
+
+  /* 個股卡 */
+  .scard { background: #131320; border: 1px solid #1c1c2e; border-radius: 14px; margin-bottom: 8px; overflow: hidden; }
+  .scard-top { display: flex; justify-content: space-between; align-items: flex-start; padding: 14px 16px 10px; }
+  .s-info .s-ticker { font-size: 17px; font-weight: 700; color: #fff; }
+  .s-info .s-name { font-size: 11px; color: #3a3a50; margin-top: 1px; }
+  .s-nums { text-align: right; }
+  .s-price { font-size: 20px; font-weight: 600; color: #fff; }
+  .s-chg { font-size: 12px; margin-top: 2px; }
+  .scard-body { padding: 0 16px 14px; }
+  .s-meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: 11px; color: #3a3a50; margin-bottom: 8px; }
+  .s-note { font-size: 12px; color: #666; }
+  .s-note em { color: #ccc; font-style: normal; }
+  .divider { height: 1px; background: #1c1c2e; margin: 0 16px; }
+
+  /* 顏色 */
+  .up { color: #30d158; }
+  .down { color: #ff453a; }
+
+  /* 新聞 */
+  .ncard { background: #131320; border: 1px solid #1c1c2e; border-radius: 14px; padding: 14px 16px; margin-bottom: 8px; }
+  .ntag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-bottom: 8px; letter-spacing: 0.5px; }
+  .t-aapl { background: #0e2a0e; color: #30d158; }
+  .t-tsm  { background: #0e1e2a; color: #0a84ff; }
+  .t-nvda { background: #0e2218; color: #30d158; }
+  .t-tsla { background: #2a1a0e; color: #ff9f0a; }
+  .t-macro{ background: #1a1a2a; color: #bf5af2; }
+  .t-watch{ background: #1a1a1a; color: #888; }
+  .ncard h3 { font-size: 14px; font-weight: 600; color: #e8e8ed; line-height: 1.45; margin-bottom: 6px; }
+  .ncard p { font-size: 12px; color: #555; line-height: 1.65; }
+
+  /* 總結 */
+  .recap { background: #131320; border: 1px solid #1c1c2e; border-radius: 14px; padding: 16px; }
+  .recap h2 { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #3a3a50; margin-bottom: 12px; }
+  .recap li { font-size: 13px; color: #ccc; padding: 7px 0 7px 16px; position: relative; border-bottom: 1px solid #1c1c2e; list-style: none; line-height: 1.55; }
+  .recap li:last-child { border-bottom: none; }
+  .recap li::before { content: "→"; position: absolute; left: 0; color: #3a3a50; }
+
+  footer { text-align: center; font-size: 11px; color: #2a2a3a; padding: 24px 0 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="label">Digital City 屏東 · AI 充電站</div>
+  <h1>📈 美股盤後簡報</h1>
+  <div class="meta">美東時間 2026 年 5 月 8 日（五）收盤</div>
+  <div class="badge">🔴 週末休市 · 下一交易日 5/11（一）</div>
+</header>
+
+<div class="wrap">
+
+  <!-- 大盤 ETF -->
+  <div class="sec">大盤指數</div>
+  <div class="duo">
+    <div class="etf-card">
+      <div class="etf-name">S&amp;P 500 ETF</div>
+      <div class="etf-ticker">VOO</div>
+      <div class="etf-price">$676.10</div>
+      <div class="etf-chg up">▲ 週線走強</div>
+    </div>
+    <div class="etf-card">
+      <div class="etf-name">NASDAQ 100 ETF</div>
+      <div class="etf-ticker">QQQ</div>
+      <div class="etf-price">$694.94</div>
+      <div class="etf-chg up">▲ 接近 52W 高</div>
+    </div>
+  </div>
+
+  <!-- AAPL -->
+  <div class="sec">核心持股</div>
+
+  <div class="scard">
+    <div class="scard-top">
+      <div class="s-info">
+        <div class="s-ticker">AAPL</div>
+        <div class="s-name">Apple Inc.</div>
+      </div>
+      <div class="s-nums">
+        <div class="s-price">$293.21</div>
+        <div class="s-chg up">▲ +$5.77 &nbsp;+2.01%</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="scard-body" style="padding-top:10px;">
+      <div class="s-meta">
+        <span>區間 $290.00 – $294.76</span>
+        <span>52W 高 $294.76 🔥</span>
+        <span>52W 低 $193.46</span>
+      </div>
+      <div class="s-note">💡 <em>Intel 晶片合作初步達成</em>（WSJ 報導）帶動今日跳漲 · Wedbush 目標價調至 $400 · Q2 財報 $111.2B +17% YoY</div>
+    </div>
+  </div>
+
+  <!-- NVDA -->
+  <div class="scard">
+    <div class="scard-top">
+      <div class="s-info">
+        <div class="s-ticker">NVDA</div>
+        <div class="s-name">NVIDIA Corp.</div>
+      </div>
+      <div class="s-nums">
+        <div class="s-price">$215.16</div>
+        <div class="s-chg up">▲ +$3.66 &nbsp;+1.73%</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="scard-body" style="padding-top:10px;">
+      <div class="s-meta">
+        <span>區間 $212.90 – $217.79</span>
+        <span>ATH $216.83 (4/27)</span>
+        <span>52W 低 $115.21</span>
+      </div>
+      <div class="s-note">💡 逼近歷史高點 · Goldman 維持買入 · <em>財報 5/20 盤後</em>（預期 Q1 營收 $780億 +77% YoY）</div>
+    </div>
+  </div>
+
+  <!-- TSM -->
+  <div class="scard">
+    <div class="scard-top">
+      <div class="s-info">
+        <div class="s-ticker">TSM</div>
+        <div class="s-name">TSMC · 台積電 ADR</div>
+      </div>
+      <div class="s-nums">
+        <div class="s-price">$411.68</div>
+        <div class="s-chg down">▼ -$2.47 &nbsp;-0.60%</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="scard-body" style="padding-top:10px;">
+      <div class="s-meta">
+        <span>區間 $400.88 – $417.00</span>
+        <span>52W 高 $420.00</span>
+        <span>52W 低 $176.47</span>
+      </div>
+      <div class="s-note">💡 <em>4月營收 NT$410.73B +17.5% YoY</em> · TSM × Sony 宣布日本熊本 JV 開發次世代影像感測器 · 分析師均價目標 $463</div>
+    </div>
+  </div>
+
+  <!-- TSLA -->
+  <div class="scard">
+    <div class="scard-top">
+      <div class="s-info">
+        <div class="s-ticker">TSLA</div>
+        <div class="s-name">Tesla, Inc.</div>
+      </div>
+      <div class="s-nums">
+        <div class="s-price">$409.05</div>
+        <div class="s-chg up">▲ +$1.26 &nbsp;+0.31%</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="scard-body" style="padding-top:10px;">
+      <div class="s-meta">
+        <span>區間 $402.12 – $415.83</span>
+        <span>52W 高 $498.83</span>
+        <span>52W 低 $273.21</span>
+      </div>
+      <div class="s-note">💡 上月底 $400 壓力再測 · <em>Q1 EPS $0.41 超預期 15.9%</em> · 上海廠 4 月出口 79,478 輛 +36% YoY · 下季財報 7/29</div>
+    </div>
+  </div>
+
+  <!-- 重要新聞 -->
+  <div class="sec">今日重要新聞</div>
+
+  <div class="ncard">
+    <span class="ntag t-aapl">AAPL</span>
+    <h3>Apple × Intel 晶片代工達成初步協議</h3>
+    <p>WSJ 獨家：Apple 與 Intel 已達成初步合作，Intel 將為 Apple 製造部分處理器晶片。Intel 當日暴漲 15%+，Apple 亦同步走強，顯示 Apple 供應鏈多元化策略正在落地。</p>
+  </div>
+
+  <div class="ncard">
+    <span class="ntag t-tsm">TSM</span>
+    <h3>TSMC × Sony 宣布日本 JV，進軍次世代影像感測器</h3>
+    <p>TSMC 與 Sony 宣布將在熊本廠成立合資公司，開發用於汽車與機器人領域的次世代 CMOS 影像感測器。同日公布 4 月營收年增 17.5%，AI 晶片需求持續強勁。</p>
+  </div>
+
+  <div class="ncard">
+    <span class="ntag t-nvda">NVDA</span>
+    <h3>Nvidia 投資 $21 億入股 IREN 數據中心</h3>
+    <p>Nvidia 宣布對 AI 數據中心公司 IREN 進行 21 億美元戰略投資，換取未來算力部署優先權。IREN 盤後飆漲 26%。財報前 Nvidia 動作頻頻，鞏固 AI 基礎建設生態。</p>
+  </div>
+
+  <div class="ncard">
+    <span class="ntag t-tsla">TSLA</span>
+    <h3>高油價帶動 EV 銷售回溫，Model Y 通過 NHTSA 新安全標準</h3>
+    <p>分析師指出伊朗地緣風險推升油價，對 EV 需求形成正向催化。Tesla Model Y 同日通過 NHTSA 最新安全標準，對品牌形象有正面加分。</p>
+  </div>
+
+  <div class="ncard">
+    <span class="ntag t-watch">📅 下週看點</span>
+    <h3>NVDA Q1 FY27 財報 — 5/20（三）盤後</h3>
+    <p>華爾街預期 Q1 營收約 $780 億（+77% YoY），Q2 指引目標 $866 億（+85%）。主要大客戶近期 Capex 上修，Blackwell GPU 出貨超預期機率高，是本月最關鍵催化劑。</p>
+  </div>
+
+  <!-- 週總結 -->
+  <div class="sec">本週總結</div>
+  <div class="recap">
+    <h2>三句話讀懂本週</h2>
+    <ul>
+      <li>大盤（VOO / QQQ）連續走強，雙雙逼近 52 週高點，伊朗停火預期緩解地緣風險為主因</li>
+      <li>AAPL 財報超預期 + Intel 合作雙催化，創 52 週新高 $294.76；TSM 4 月營收亮眼確認 AI 需求韌性</li>
+      <li>NVDA 逼近 ATH，市場已轉向 5/20 財報博弈；TSLA 守住 $400 關口，Robotaxi 進展為下半年最大看點</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  Digital City 屏東 · 知識組 · 美股盤後簡報<br>
+  資料來源：Investing.com · Robinhood · MacroTrends · TradingView · Finviz<br>
+  本簡報僅供參考，不構成投資建議
+</footer>
+
+</body>
+</html>
